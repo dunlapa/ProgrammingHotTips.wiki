@@ -1,6 +1,18 @@
 # ember (2.13.4)
+* `model.set(...)` triggers computed property updates
+  * Conversely, setting a model attribute without `set()` will allow a model value to be changed while not triggering updates
+* `model.property` of a computed property will return the function for computing the property
+  * `model.get('property')` will cause the property to compute and return computed value
+  * To be safe, always use `model.get(...)`
 
-## ember-data (2.13.2)
+# ember-data (2.13.2)
 * deleted records don't appear in `store.peekAll()`
 * deleted records must be unloaded **if**:
   * The api will return a record with the same id of the deleted record
+* `record.rollbackAttributes()` of a new (state is `uncommitted`) record will remove record from store
+* `store.unloadAll()` is currently broken. Don't use!
+* `store.filter()` returns a live array. In other words, it magically updates itself as records are added and removed through API calls.
+  * `store.filter()` is also deprecated. Avoid!
+
+# ember testing
+* Always `assert.expect()`. This keeps the test from ending before all async procedures have finished.
