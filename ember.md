@@ -10,7 +10,8 @@
   * To remove client side records without effecting DB:
     1. Break relationships of models ([Removing Relationships](https://guides.emberjs.com/v2.14.0/models/relationships/#toc_removing-relationships))
     2. `model.unloadRecord()` on each model
-    3. Repeat this for each model in dependency chain
+    3. If the API call does not return an association with id, you will have to explicitly rebuild the relationship
+    4. Repeat this for each model in dependency chain
 * deleted records don't appear in `store.peekAll()`
 * deleted records must be unloaded **if**:
   * The api will return a record with the same id of the deleted record
