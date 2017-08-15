@@ -1,4 +1,4 @@
-# MySQL
+# Lessons Learned
 * Table names are case sensitive, Column names are not
 * Same table cannot be used in `delete from` and `select` sub-query
   * Cannot do this: `DELETE FROM table_a WHERE id IN ( SELECT id FROM table_a )`
