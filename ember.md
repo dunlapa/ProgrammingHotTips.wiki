@@ -6,6 +6,11 @@
   * To be safe, always use `model.get(...)`
 
 # ember-data (2.13.2)
+* Records are not removed from `store` until explicitly remove (`model.deleteRecord()` / `model.unloadRecord()`)
+  * To remove client side records without effecting DB:
+    1. Break relationships of models ([Removing Relationships](https://guides.emberjs.com/v2.14.0/models/relationships/#toc_removing-relationships))
+    2. `model.unloadRecord()` on each model
+    3. Repeat this for each model in dependency chain
 * deleted records don't appear in `store.peekAll()`
 * deleted records must be unloaded **if**:
   * The api will return a record with the same id of the deleted record
@@ -14,5 +19,6 @@
 * `store.filter()` returns a live array. In other words, it magically updates itself as records are added and removed through API calls.
   * `store.filter()` is also deprecated. Avoid!
 
-# ember testing
+# testing
 * Always `assert.expect()`. This keeps the test from ending before all async procedures have finished.
+* Mirage `server.db` modifications can carry over into other tests.
