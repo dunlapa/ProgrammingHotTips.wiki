@@ -12,7 +12,7 @@
     1. `model.unloadRecord()` on each model
     1. If the API call does not return an association with id, you will have to explicitly rebuild the relationship
     1. Repeat this for each model in dependency chain
-* deleted records don't appear in `store.peekAll()`
+* ~~deleted records don't appear in `store.peekAll()`~~
 * deleted records must be unloaded **if**:
   * The api will return a record with the same id of the deleted record
 * `record.rollbackAttributes()` of a new (state is `uncommitted`) record will remove record from store
