@@ -1,4 +1,3 @@
-# CSS
 ## Selector specificity
 [Spec](https://www.w3.org/TR/CSS2/cascade.html#specificity)<br />
 General order of importance goes:
