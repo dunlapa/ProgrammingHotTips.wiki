@@ -1,5 +1,5 @@
 * Update on `props` change or local `state` changes.
-  * Update includes following life cycle functions
+  * Update includes following life cycle functions (only pre React 16)
     1. `componentWillReceiveProps()`
     1. `shouldComponentUpdate()`
     1. `componentWillUpdate()`
