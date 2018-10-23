@@ -2,7 +2,7 @@
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
 
-# vimdiff
+## vimdiff
 
 * switch between buffers `ctrl-w ctrl-w`
 * Go to next difference `]c`
