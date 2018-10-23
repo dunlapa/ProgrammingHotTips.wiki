@@ -1,4 +1,3 @@
-# Components #
 * Update on `props` change or local `state` changes.
   * Update includes following life cycle functions
     1. `componentWillReceiveProps()`
