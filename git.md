@@ -5,3 +5,4 @@
 * Commit chunks of a file
   * `git add --interactive` then choose patch
   * `git add -p` goes directly to interactive patch mode
+* Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)
