@@ -2,3 +2,6 @@
 * Squash commits `git rebase HEAD~<number_of_commits> -i`
 * Remove a file from being tracked: `git update-index --skip-worktree <file>`
 * Re-add a file to being tracked: `git update-index --no-skip-worktree <file>`
+* Commit chunks of a file
+  * `git add --interactive` then choose patch
+  * `git add -p` goes directly to interactive patch mode
