@@ -7,3 +7,4 @@
   * `git add -p` goes directly to interactive patch mode
 * Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
 * Ignore local files unique to me: `.git/info/exclude`
+* Change branch name: `git -m <old_name> <new_name>` (-m means move)
