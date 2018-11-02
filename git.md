@@ -1,4 +1,5 @@
-* `git commit --amend --author "<new_name>"`
+* Add a change to the last commit: `git commit -a --amend`
+* Change author of last commit: `git commit --amend --author "<new_name>"`
 * Squash commits `git rebase HEAD~<number_of_commits> -i`
 * Merge and Squash in one command: `git merge --squash <branch>`
 * Remove a file from being tracked: `git update-index --skip-worktree <file>`
@@ -9,3 +10,21 @@
 * Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
 * Ignore local files unique to me: `.git/info/exclude`
 * Change branch name: `git -m <old_name> <new_name>` (-m means move)
+* `merge.tool` is config for which merge tool to use
+* Display log messages in different formats: `git log --pretty=oneline` (more predefined formats in man)
+* `^` denotes minus one (`HEAD^` is commit before most recent commit)
+* `~N` is the number of previous revisions (`HEAD~1` is the commit before most recent)
+* Show just number of changes `git diff --stat 1.0`
+* A '^' in front of a commit hash denotes the first commit to a repository
+* Detect copies
+  * in a file: `git blame -M <file>`
+  * between files: `git blame -C -C <file>`
+  * within log: `git log -C -C -l -p`
+* Reset changes to a previous point in history
+  * stage previous commits while resetting: `--soft`
+  * erase previous commits from history: `--hard`
+* Manipulate history of commits: `git rebase -i <list_of_commits>` (interactive mode)
+  * Reorder commits: `p/pick` and move commits into desired order
+  * Combine commits: `s/squash` will combine the squashed commit with the picked commit above it
+  * Split or modify commits: `e/edit` will stop rebase process at commit and allow modifications such as making 2 new commits in place of the 1 existing commit
+  
