@@ -27,4 +27,4 @@
   * Reorder commits: `p/pick` and move commits into desired order
   * Combine commits: `s/squash` will combine the squashed commit with the picked commit above it
   * Split or modify commits: `e/edit` will stop rebase process at commit and allow modifications such as making 2 new commits in place of the 1 existing commit
-  
+* Add new remote alias: `git remote add <alias> <remote_url>`
