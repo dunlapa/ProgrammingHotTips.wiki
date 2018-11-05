@@ -28,3 +28,6 @@
   * Combine commits: `s/squash` will combine the squashed commit with the picked commit above it
   * Split or modify commits: `e/edit` will stop rebase process at commit and allow modifications such as making 2 new commits in place of the 1 existing commit
 * Add new remote alias: `git remote add <alias> <remote_url>`
+* Cleanup git disk space: `git gc`
+  * takes longer: `git gc --agressive`
+* Rebase a branch twice removed from master back to master: `git rebase --onto master <initial_branch> <branch_from_initial>`
