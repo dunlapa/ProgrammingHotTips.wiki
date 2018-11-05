@@ -31,3 +31,14 @@
 * Cleanup git disk space: `git gc`
   * takes longer: `git gc --agressive`
 * Rebase a branch twice removed from master back to master: `git rebase --onto master <initial_branch> <branch_from_initial>`
+* Search for a bug causing commit with `git bisect`
+  * start the search: `git bisect start`
+  * mark commit as bad: `git bisect bad`
+  * mark starting good commit: `git bisect good <commit/tag>`
+  * mark current commit as good: `git bisect good`
+  * return to branch: `git bisect reset`
+  * visualize history: `git bisect visualize`
+  * show history of marked commits: `git bisect log`
+  * supply a file to fix bisect history: `git bisect replay <file>`
+  * automate testing a bisect commit (where test script return 0 for bad and 1 for good): `git bisect run /path/to/script`
+    * use a file in an outside directory to avoid git from changing the file with bisecting occurs
