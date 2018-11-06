@@ -1,44 +1,60 @@
 * Add a change to the last commit: `git commit -a --amend`
 * Change author of last commit: `git commit --amend --author "<new_name>"`
-* Squash commits `git rebase HEAD~<number_of_commits> -i`
 * Merge and Squash in one command: `git merge --squash <branch>`
-* Remove a file from being tracked: `git update-index --skip-worktree <file>`
-* Re-add a file to being tracked: `git update-index --no-skip-worktree <file>`
 * Commit chunks of a file
   * `git add --interactive` then choose patch
   * `git add -p` goes directly to interactive patch mode
 * Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
-* Ignore local files unique to me: `.git/info/exclude`
 * Change branch name: `git -m <old_name> <new_name>` (-m means move)
 * `merge.tool` is config for which merge tool to use
 * Display log messages in different formats: `git log --pretty=oneline` (more predefined formats in man)
 * `^` denotes minus one (`HEAD^` is commit before most recent commit)
 * `~N` is the number of previous revisions (`HEAD~1` is the commit before most recent)
 * Show just number of changes `git diff --stat 1.0`
-* A '^' in front of a commit hash denotes the first commit to a repository
+* A `^` in front of a commit hash denotes the first commit to a repository
 * Detect copies
   * in a file: `git blame -M <file>`
   * between files: `git blame -C -C <file>`
   * within log: `git log -C -C -l -p`
-* Reset changes to a previous point in history
-  * stage previous commits while resetting: `--soft`
-  * erase previous commits from history: `--hard`
+* Add new remote alias: `git remote add <alias> <remote_url>`
+
+## rebase
+
+* Squash commits `git rebase HEAD~<number_of_commits> -i`
 * Manipulate history of commits: `git rebase -i <list_of_commits>` (interactive mode)
   * Reorder commits: `p/pick` and move commits into desired order
   * Combine commits: `s/squash` will combine the squashed commit with the picked commit above it
   * Split or modify commits: `e/edit` will stop rebase process at commit and allow modifications such as making 2 new commits in place of the 1 existing commit
-* Add new remote alias: `git remote add <alias> <remote_url>`
-* Cleanup git disk space: `git gc`
-  * takes longer: `git gc --agressive`
 * Rebase a branch twice removed from master back to master: `git rebase --onto master <initial_branch> <branch_from_initial>`
-* Search for a bug causing commit with `git bisect`
-  * start the search: `git bisect start`
-  * mark commit as bad: `git bisect bad`
-  * mark starting good commit: `git bisect good <commit/tag>`
-  * mark current commit as good: `git bisect good`
-  * return to branch: `git bisect reset`
-  * visualize history: `git bisect visualize`
-  * show history of marked commits: `git bisect log`
-  * supply a file to fix bisect history: `git bisect replay <file>`
-  * automate testing a bisect commit (where test script return 0 for bad and 1 for good): `git bisect run /path/to/script`
-    * use a file in an outside directory to avoid git from changing the file with bisecting occurs
+
+## reset
+
+Reset changes to a previous point in history
+* stage previous commits while resetting: `--soft`
+* erase previous commits from history: `--hard`
+
+## Ignore files
+
+* Ignore local files unique to me: `.git/info/exclude`
+* Remove a file from being tracked: `git update-index --skip-worktree <file>`
+* Re-add a file to being tracked: `git update-index --no-skip-worktree <file>`
+
+## bisect
+
+Search for a bug causing commit with `git bisect`
+
+* start the search: `git bisect start`
+* mark commit as bad: `git bisect bad`
+* mark starting good commit: `git bisect good <commit/tag>`
+* mark current commit as good: `git bisect good`
+* return to branch: `git bisect reset`
+* visualize history: `git bisect visualize`
+* show history of marked commits: `git bisect log`
+* supply a file to fix bisect history: `git bisect replay <file>`
+* automate testing a bisect commit (where test script return 0 for bad and 1 for good): `git bisect run /path/to/script`
+  * use a file in an outside directory to avoid git from changing the file with bisecting occurs
+
+## cleanup
+
+* Cleanup git disk space: `git gc`
+* takes longer: `git gc --agressive`
