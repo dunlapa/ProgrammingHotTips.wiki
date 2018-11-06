@@ -2,8 +2,9 @@
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
 
-## vim tags
+## vim tags ([good resource](https://andrew.stwrt.ca/posts/vim-ctags/))
 * Generate tags file: `ctags`
+  * Generate from current directory: `ctags -R .`
 * Jump to function under cursor: `Ctrl-]`
   * alternatives: `g<LeftMouse>`/`<C-LeftMouse>`
 * Jump back: `Ctrl-t`
