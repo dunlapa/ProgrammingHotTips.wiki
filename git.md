@@ -8,7 +8,7 @@
 * Change branch name: `git -m <old_name> <new_name>` (-m means move)
 * `merge.tool` is config for which merge tool to use
 * Display log messages in different formats: `git log --pretty=oneline` (more predefined formats in man)
-* Show logs since branch creation: `git log master...<your_branch_name>`
+* Show logs since branch creation: `git log master..<your_branch_name>`
 * `^` denotes minus one (`HEAD^` is commit before most recent commit)
 * `~N` is the number of previous revisions (`HEAD~1` is the commit before most recent)
 * Show just number of changes `git diff --stat 1.0`
