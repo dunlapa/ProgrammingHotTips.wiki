@@ -18,7 +18,7 @@
 
 ## Alias commands
 
-* Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
+* Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)
 
 ## log
 
