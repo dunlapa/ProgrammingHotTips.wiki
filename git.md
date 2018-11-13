@@ -4,7 +4,6 @@
 * Commit chunks of a file
   * `git add --interactive` then choose patch
   * `git add -p` goes directly to interactive patch mode
-* Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
 * Change branch name: `git -m <old_name> <new_name>` (-m means move)
 * `merge.tool` is config for which merge tool to use
 * `^` denotes minus one (`HEAD^` is commit before most recent commit)
@@ -16,6 +15,10 @@
   * between files: `git blame -C -C <file>`
   * within log: `git log -C -C -l -p`
 * Add new remote alias: `git remote add <alias> <remote_url>`
+
+## Alias commands
+
+* Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)\
 
 ## log
 
