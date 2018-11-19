@@ -1,3 +1,5 @@
+* Set global user name: `git config --global user.name "<name>"`
+* Set global email: `git config --global user.email "<email>"`
 * Add a change to the last commit: `git commit -a --amend`
 * Change author of last commit: `git commit --amend --author "<new_name>"`
 * Merge and Squash in one command: `git merge --squash <branch>`
