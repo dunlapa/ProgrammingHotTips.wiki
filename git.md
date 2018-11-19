@@ -8,7 +8,6 @@
 * `merge.tool` is config for which merge tool to use
 * `^` denotes minus one (`HEAD^` is commit before most recent commit)
 * `~N` is the number of previous revisions (`HEAD~1` is the commit before most recent)
-* Show just number of changes `git diff --stat 1.0`
 * A `^` in front of a commit hash denotes the first commit to a repository
 * Detect copies
   * in a file: `git blame -M <file>`
@@ -28,6 +27,11 @@
 * Show logs with dates: `git log --pretty=format:"%h%x09%an%x09%ad%x09%s"` (`--date=short`)
 * Show commit graph: `git log --graph --pretty=oneline --abbrev-commit`
 * Show branches in graph: `git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset%n' --abbrev-commit --date=relative --branches`
+
+## diff
+
+* Show just number of changes per-file `git diff --stat <commit>`
+* Show only files name: `git diff --name-only`
 
 ## rebase
 
