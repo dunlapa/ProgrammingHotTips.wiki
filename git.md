@@ -42,7 +42,8 @@
   * Combine commits: `s/squash` will combine the squashed commit with the picked commit above it
   * Split or modify commits: `e/edit` will stop rebase process at commit and allow modifications such as making 2 new commits in place of the 1 existing commit
   * Example: Squash commits `git rebase -i HEAD~<number_of_commits>`
-* Rebase a branch twice removed from master back to master: `git rebase --onto master <initial_branch> <branch_from_initial>`
+* Rebase a branch twice removed from master back to master: `git rebase --onto <target> <branch_a> <branch_b>`
+  * This basically says, take `branch_b`, figure out the patches since it diverged from `branch_a` replay these patches in `branch_b` as if it was based directly off the target branch instead.
 
 ## reset
 
