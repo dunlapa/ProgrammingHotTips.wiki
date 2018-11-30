@@ -16,6 +16,7 @@
   * between files: `git blame -C -C <file>`
   * within log: `git log -C -C -l -p`
 * Add new remote alias: `git remote add <alias> <remote_url>`
+* Delete branch from remote: `git push --delete <remote> <branch>`
 
 ## Alias commands
 
