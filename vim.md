@@ -1,6 +1,9 @@
 * Save and close all buffers: `:wqa`
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
+* `"*` or `"+` are registers to the system's clipboard
+  * `"*P` will paste whatever is in the system clipboard
+  * `"*yy` will copy the current line to the system clipboard
 
 ## vim tags ([good resource](https://andrew.stwrt.ca/posts/vim-ctags/))
 * Generate tags file: `ctags`
