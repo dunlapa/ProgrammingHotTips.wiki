@@ -3,9 +3,6 @@
 * Add a change to the last commit: `git commit -a --amend`
 * Change author of last commit: `git commit --amend --author "<new_name>"`
 * Merge and Squash in one command: `git merge --squash <branch>`
-* Commit chunks of a file
-  * `git add --interactive` then choose patch
-  * `git add -p` goes directly to interactive patch mode
 * Change branch name: `git -m <old_name> <new_name>` (-m means move)
 * `merge.tool` is config for which merge tool to use
 * `^` denotes minus one (`HEAD^` is commit before most recent commit)
@@ -51,6 +48,13 @@
 Reset changes to a previous point in history
 * stage previous commits while resetting: `--soft`
 * erase previous commits from history: `--hard`
+
+## hunks
+
+* Commit chunks of a file
+  * `git add --interactive` then choose patch
+  * `git add -p` goes directly to interactive patch mode
+* `-p` on the end of `checkout` or `reset` will guide you through the hunks of a commit to do the operation on.
 
 ## Ignore files
 
