@@ -2,6 +2,7 @@
 
 * `incomplete type` Missing and include statement for the class trying to be used
 * `no matching function` Mismatch argument type (Wrong class, wrong reference/pointer)
+* `conversion from <type*> to non-scalar type <type> requested` Trying to assign a pointer to an object
 
 # Random
 
@@ -11,6 +12,12 @@
 * declaring default ctor/dtor in `.cpp` (instead of `.h`) prevents compiler from re-compiling ctor/dtor
 * Forward declarations can be used if no information about the class is needed (like method argument declaration)
   * Need to include if information about a class is needed (like size if an object of class is declared in header)
+* `new Object()` allocates memory on the heap
+  * Instance must be `delete`d manually
+  * Must be stored in a pointer `Object* x = new Object()`
+* `Object x;` allocates memory on the stack
+  * object gets freed when out of scope
+  * `Object x(args)` if the constructor has arguments
 
 # Qt
 
