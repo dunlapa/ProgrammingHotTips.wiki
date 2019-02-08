@@ -20,6 +20,19 @@
   * `Object x(args)` if the constructor has arguments
     * `Object x()` is not valid?
 
+# gtest
+
+* `ASSERT_[condition]` terminates program at first failure
+* `EXPECT_[condition]` continues running program if fails
+* `TEST([Suit_Name], [Test_Case])` runs only code in tests scope
+* `TEST_F([Fixture_Class], [Test_Case])` 
+  * executes fixture class constructor before test
+  * allows direct access to any public fixture fields and methods
+  * executes destructor when test is finished
+  * *Qt Note:* Qt signal spy automatically verifies expectations and clears counts at end of test
+* `TEST_P([Fixture_Class], [Test_Case])` allows test fixture to have a parameterized field(s)
+  * `INSTANTIATE_TEST_CASE_P` to create test cases with parameterized field(s) filled in
+
 # Qt
 
 ## Random
