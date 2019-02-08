@@ -35,6 +35,6 @@
 
 # Qt
 
-## Random
+## Random Notes
 
 * `connect`ions are destroyed if either reference in the `connect` statement is freed
