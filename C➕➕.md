@@ -4,7 +4,7 @@
 * `no matching function` Mismatch argument type (Wrong class, wrong reference/pointer)
 * `conversion from <type*> to non-scalar type <type> requested` Trying to assign a pointer to an object
 
-# Random
+# Random Notes
 
 * References are not copies but can invoke methods with a `.` like a real object
 * References can never be null
