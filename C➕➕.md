@@ -38,3 +38,4 @@
 ## Random Notes
 
 * `connect`ions are destroyed if either reference in the `connect` statement is freed
+* `emit` executes the sockets connected to the emitted signal immediately unless otherwise configured/specified
