@@ -6,7 +6,7 @@
 
 # Debugging
 
-* 'dwo' = dwarf object file
+* `dwo` = dwarf object file
   * File used to save debug information of object files such as where symbols are located and source maps
   * `dwp` file is the same but for library/executable level
   * [Build with dwarf](http://www.productive-cpp.com/improving-cpp-builds-with-split-dwarf/)
