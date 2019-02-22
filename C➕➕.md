@@ -4,6 +4,14 @@
 * `no matching function` Mismatch argument type (Wrong class, wrong reference/pointer)
 * `conversion from <type*> to non-scalar type <type> requested` Trying to assign a pointer to an object
 
+# Debugging
+
+* 'dwo' = dwarf object file
+  * File used to save debug information of object files such as where symbols are located and source maps
+  * `dwp` file is the same but for library/executable level
+  * [Build with dwarf](http://www.productive-cpp.com/improving-cpp-builds-with-split-dwarf/)
+  * [How debuggers work with dwarf](https://eli.thegreenplace.net/2011/02/07/how-debuggers-work-part-3-debugging-information/)
+
 # Random Notes
 
 * References are not copies but can invoke methods with a `.` like a real object
