@@ -16,6 +16,7 @@
 
 * References are not copies but can invoke methods with a `.` like a real object
 * References can never be null
+* If a function takes a pointer, then the address operator (`&RefObj`) must be applied to the reference to pass it as a pointer argument
 * C++ will automatically convert a real object into a reference if the method signature requires a reference (no `&` needed)
 * declaring default ctor/dtor in `.cpp` (instead of `.h`) prevents compiler from re-compiling ctor/dtor
 * Forward declarations can be used if no information about the class is needed (like method argument declaration)
@@ -47,4 +48,4 @@
 
 * `connect`ions are destroyed if either reference in the `connect` statement is freed
 * `emit` executes the sockets connected to the emitted signal immediately unless otherwise configured/specified
-* sockets are executed in the order of the connect statements are executed in the code.
+* slots are executed in the order of the connect statements are executed in the code.
