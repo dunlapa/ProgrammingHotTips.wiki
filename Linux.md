@@ -5,3 +5,9 @@
   * `ls | head -n 1 | xargs cat` will list files in directory, take first file, and use it as the argument for `cat`
   * `ls | head -n 1 | xargs -I <token> mv <token> ~/` will list files in directory, take first file, and use it in `mv` where `<token>` is placed
 * `c++filt [mangled-string]` To de-mangle a function string from a stack trace
+
+## Top
+
+* <kbd>shift</kbd>+<kbd>m</kbd> will sort by memory usage
+* <kbd>shift</kbd>+<kbd>f</kbd> will open an interactive menu
+  * <kbd>s</kbd> will select the highlighted field as sorted field
