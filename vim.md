@@ -4,6 +4,7 @@
 
 # Navigation
 
+* [General navigation](vimdoc.sourceforge.net/htmldoc/motion.html#motion.txt)
 * `vf(` will visual block to the next left paren
 * `vt(` will visual block just before the next left paren
 
