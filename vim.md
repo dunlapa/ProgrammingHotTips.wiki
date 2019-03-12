@@ -5,6 +5,19 @@
   * `"*P` will paste whatever is in the system clipboard
   * `"+yy` will copy the current line to the system clipboard
 
+# Navigation
+
+* `vf(` will visual block to the next left paren
+* `vt(` will visual block just before the next left paren
+
+# Visual Mode
+
+* While in (any of the three) Visual mode(s), pressing 'o' will move the cursor to the opposite end of the selection. In Visual Block mode, you can also press 'O', allowing you to position the cursor in any of the four 
+* If you have some yanked text, pressing 'p' or 'P' while in Visual mode will replace the selected text with the already yanked text. (After this, the previously selected text will be yanked.)
+* Press 'gv' in Normal mode to restore your previous 
+* It's really worth it to check out the register functionality in Vim: ':help registers'.
+* If you're still eager to use the mouse-juggling middle-mouse trick of common unix copy-n-paste, or are into bending space and time with i_CTRL-R<reg>, consider checking out ':set paste' and ':set pastetoggle'. (Or in the latter case, try with i_CTRL-R_CTRL-O..) 
+
 # Splitting Window
 
 * `ctrl-w v` to split vertically
