@@ -10,8 +10,8 @@
 # Copy/Paste
 
 * Can get previously yanked text using [registers](https://superuser.com/a/102828)
-  * `1p` will paste the previously yanked text
-  * `0p` is the same as `p` and pastes the last yanked text
+  * `"1p` will paste the previously yanked text
+  * `"0p` is the same as `p` and pastes the last yanked text
 * `"*` or `"+` are registers to the system's clipboard
   * `"*P` will paste whatever is in the system clipboard
   * `"+yy` will copy the current line to the system clipboard
