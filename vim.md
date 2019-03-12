@@ -1,14 +1,20 @@
 * Save and close all buffers: `:wqa`
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
-* `"*` or `"+` are registers to the system's clipboard
-  * `"*P` will paste whatever is in the system clipboard
-  * `"+yy` will copy the current line to the system clipboard
 
 # Navigation
 
 * `vf(` will visual block to the next left paren
 * `vt(` will visual block just before the next left paren
+
+# Copy/Paste
+
+* Can get previously yanked text using [registers](https://superuser.com/a/102828)
+  * `1p` will paste the previously yanked text
+  * `0p` is the same as `p` and pastes the last yanked text
+* `"*` or `"+` are registers to the system's clipboard
+  * `"*P` will paste whatever is in the system clipboard
+  * `"+yy` will copy the current line to the system clipboard
 
 # Visual Mode
 
