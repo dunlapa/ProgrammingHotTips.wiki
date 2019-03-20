@@ -41,6 +41,15 @@
   * *Qt Note:* Qt signal spy automatically verifies expectations and clears counts at end of test
 * `TEST_P([Fixture_Class], [Test_Case])` allows test fixture to have a parameterized field(s)
   * `INSTANTIATE_TEST_CASE_P` to create test cases with parameterized field(s) filled in
+* gtest provides virtual methods for setup and teardown of each test. Syntax should look like:
+```c++
+virtual void SetUp()
+{
+}
+virtual void TearDown()
+{
+}
+```
 * `ReturnRef` must be used if a mock's method returns a ref instead of a value
 
 # Qt
