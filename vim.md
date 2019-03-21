@@ -1,6 +1,7 @@
 * Save and close all buffers: `:wqa`
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
+* `ciw` deletes current word regardless of position and switches to insert mode
 
 # Navigation
 
