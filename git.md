@@ -12,13 +12,17 @@
   * in a file: `git blame -M <file>`
   * between files: `git blame -C -C <file>`
   * within log: `git log -C -C -l -p`
-* Add new remote alias: `git remote add <alias> <remote_url>`
-* Delete branch from remote: `git push --delete <remote> <branch>`
-  * short hand `git push origin :<branch>`
 
 ## Alias commands
 
 * Add alias: `git config --global alias.ci "commit"` (adds ci as an alias for commit)
+
+## remotes
+
+* Show remote branches `git branch -r`
+* Add new remote alias: `git remote add <alias> <remote_url>`
+* Delete branch from remote: `git push --delete <remote> <branch>`
+  * short hand `git push origin :<branch>`
 
 ## log
 
