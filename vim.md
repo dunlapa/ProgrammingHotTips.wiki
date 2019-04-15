@@ -2,6 +2,7 @@
 * vim terminal `:term`
 * prepend all selected lines with `#` while in visual mode: `:norm I#`
 * `ciw` deletes current word regardless of position and switches to insert mode
+* [Anti-patterns](https://sanctum.geek.nz/arabesque/vim-anti-patterns/)
 
 # Navigation
 
