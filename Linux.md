@@ -12,3 +12,8 @@
 * <kbd>shift</kbd>+<kbd>m</kbd> will sort by memory usage
 * <kbd>shift</kbd>+<kbd>f</kbd> will open an interactive menu
   * <kbd>s</kbd> will select the highlighted field as sorted field
+
+# Resources
+
+* `/usr/share/dict/words` for a list of English words in alphabetical order
+* `/usr/share/dict/propernames` for a list of names in alphabetical order
