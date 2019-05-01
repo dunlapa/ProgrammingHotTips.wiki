@@ -28,6 +28,8 @@
   * object gets freed when out of scope
   * `Object x(args)` if the constructor has arguments
     * `Object x()` is not valid?
+* `STL` standard template library will initialize to valid default values
+  * primitive types like `int` or `char` have random values at initialization and must be set to a default value
 
 # gtest
 
