@@ -19,7 +19,7 @@
 * `/usr/share/dict/words` for a list of English words in alphabetical order
 * `/usr/share/dict/propernames` for a list of names in alphabetical order
 
-# Bash
+# Bash scripting
 
 * Execute command on `CTRL+C`
   * `trap 'some_executable_function' SIGINT`
