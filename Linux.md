@@ -21,7 +21,7 @@
 
 # Bash scripting
 
-* Execute command on `CTRL+C`
+* Execute command on <kbd>Ctrl</kbd>+<kbd>c</kbd>
   * `trap 'some_executable_function' SIGINT`
 * Add color to text with `echo` ([ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code))
 ```
