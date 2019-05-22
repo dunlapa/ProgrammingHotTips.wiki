@@ -54,6 +54,13 @@ virtual void TearDown()
 ```
 * `ReturnRef` must be used if a mock's method returns a ref instead of a value
 
+## Mutate mock function arguments
+
+* `DoAll(SetArgReferee<0>(value), Return(return_value))` can be used in a `WillOnce` or equivalent statement
+  * `DoAll` will execute a list of macro commands
+  * `SetArgReferee<0>(value)` in this case will set the first argument of the mock function to `value`
+  * `Return(return_value)` will return `return_value` from the mock function when called
+
 # Qt
 
 ## Random Notes
