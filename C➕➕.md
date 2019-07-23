@@ -30,6 +30,7 @@
     * `Object x()` is not valid?
 * `STL` standard template library will initialize to valid default values
   * primitive types like `int` or `char` have random values at initialization and must be set to a default value
+* Functional equivalent form of operator: `object.operator*()`
 
 # gtest
 
