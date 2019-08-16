@@ -31,6 +31,7 @@
 * `STL` standard template library will initialize to valid default values
   * primitive types like `int` or `char` have random values at initialization and must be set to a default value
 * Functional equivalent form of operator: `object.operator*()`
+* Transform `X % C == 0` to `X & (C-1) == 0`
 
 # gtest
 
