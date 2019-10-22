@@ -9,6 +9,19 @@
 * [General navigation](vimdoc.sourceforge.net/htmldoc/motion.html#motion.txt)
 * `vf(` will visual block to the next left paren
 * `vt(` will visual block just before the next left paren
+* `*` searches for the word under the cursor
+
+## Jump
+
+* `H` cursor to top of screen
+* `M` cursor to middle screen
+* `L` cursor to bottom of screen
+* `zt` move screen so cursor at top
+* `zz` move screen so cursor at middle
+* `zb` move screen so cursor at bottom
+* `''` (two single quotes) jump to last line before jumping
+* `'.` jump to last edit
+* `"` jump to last position
 
 # Copy/Paste
 
@@ -18,6 +31,7 @@
 * `"*` or `"+` are registers to the system's clipboard
   * `"*P` will paste whatever is in the system clipboard
   * `"+yy` will copy the current line to the system clipboard
+  * `"+p` seems to paste from system clipboard into vim
 
 # Visual Mode
 
