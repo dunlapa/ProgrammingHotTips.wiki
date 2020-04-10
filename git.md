@@ -12,6 +12,7 @@
   * in a file: `git blame -M <file>`
   * between files: `git blame -C -C <file>`
   * within log: `git log -C -C -l -p`
+* When resolving merge conflicts `git checkout --ours/--theirs` to wholesale take one of the branches
 
 ## Alias commands
 
