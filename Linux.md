@@ -1,3 +1,6 @@
+# Navigation
+* `cd -` will navigate to previous location regardless of directory structure
+
 # Tools
 
 * `stress` puts configurable load on the local system.
